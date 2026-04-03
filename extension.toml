@@ -1,0 +1,6 @@
+id = "solarized-dark-vscode-theme"
+name = "Solari-Zed"
+version = "0.0.1"
+schema_version = 1
+authors = ["Chris Scott"]
+description = "A Zed theme based on the VSCode Solarized Dark theme"
