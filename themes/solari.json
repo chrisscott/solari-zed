@@ -33,15 +33,15 @@
         "icon.accent": "#268bd2ff",
 
         "element.background": "#073642ff",
-        "element.hover": "#073642cc",
-        "element.active": "#0a4050ff",
-        "element.selected": "#0a4050ff",
+        "element.hover": "#0a4050ff",
+        "element.active": "#0e4a5cff",
+        "element.selected": "#14536aff",
         "element.disabled": "#07364266",
 
         "ghost_element.background": "#00000000",
-        "ghost_element.hover": "#07364299",
-        "ghost_element.active": "#073642cc",
-        "ghost_element.selected": "#073642cc",
+        "ghost_element.hover": "#0a4050cc",
+        "ghost_element.active": "#0e4a5cff",
+        "ghost_element.selected": "#14536aff",
         "ghost_element.disabled": "#07364233",
 
         "title_bar.background": "#00212bff",
